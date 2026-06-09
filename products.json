@@ -1,0 +1,330 @@
+[
+  {
+    "id": "ss_1",
+    "name": "2 Sound Crackers",
+    "category": "Single Sound",
+    "originalPrice": 60,
+    "discountPrice": 22,
+    "description": "Double sound experience, 10 pieces per box"
+  },
+  {
+    "id": "ss_2",
+    "name": "3 1/2 Laxmi Crackers",
+    "category": "Single Sound",
+    "originalPrice": 80,
+    "discountPrice": 30,
+    "description": "Traditional gold foil single loud sound, 10 pieces"
+  },
+  {
+    "id": "ss_3",
+    "name": "4 Laxmi Crackers",
+    "category": "Single Sound",
+    "originalPrice": 100,
+    "discountPrice": 38,
+    "description": "Loud sound, high quality paper wrap, 10 pieces"
+  },
+  {
+    "id": "ss_4",
+    "name": "5 English Crackers",
+    "category": "Single Sound",
+    "originalPrice": 120,
+    "discountPrice": 45,
+    "description": "Vibrant and sharp explosion, 10 pieces"
+  },
+  {
+    "id": "ss_5",
+    "name": "Kuruvi Crackers (Sparrow)",
+    "category": "Single Sound",
+    "originalPrice": 40,
+    "discountPrice": 15,
+    "description": "Classic sparrow brand micro-crackers, 10 pieces"
+  },
+  {
+    "id": "sp_1",
+    "name": "7cm Electric Sparklers",
+    "category": "Sparklers",
+    "originalPrice": 50,
+    "discountPrice": 18,
+    "description": "Crisp white sparklers, child safe, 10 sticks"
+  },
+  {
+    "id": "sp_2",
+    "name": "7cm Color Sparklers",
+    "category": "Sparklers",
+    "originalPrice": 60,
+    "discountPrice": 22,
+    "description": "Multi-color red, green, yellow sparks, 10 sticks"
+  },
+  {
+    "id": "sp_3",
+    "name": "10cm Electric Sparklers",
+    "category": "Sparklers",
+    "originalPrice": 80,
+    "discountPrice": 32,
+    "description": "Extra bright white sparks, long lasting, 10 sticks"
+  },
+  {
+    "id": "sp_4",
+    "name": "10cm Color Sparklers",
+    "category": "Sparklers",
+    "originalPrice": 100,
+    "discountPrice": 38,
+    "description": "Long lasting colored sparkles, 10 sticks"
+  },
+  {
+    "id": "sp_5",
+    "name": "12cm Green Sparklers",
+    "category": "Sparklers",
+    "originalPrice": 130,
+    "discountPrice": 48,
+    "description": "Vibrant emerald green sparks, 10 sticks"
+  },
+  {
+    "id": "sp_6",
+    "name": "15cm Red Sparklers",
+    "category": "Sparklers",
+    "originalPrice": 160,
+    "discountPrice": 58,
+    "description": "Intense ruby red sparks, 10 sticks"
+  },
+  {
+    "id": "sp_7",
+    "name": "30cm Electric Sparklers",
+    "category": "Sparklers",
+    "originalPrice": 280,
+    "discountPrice": 98,
+    "description": "Mega sparklers, runs for over 2 minutes, 10 sticks"
+  },
+  {
+    "id": "sp_8",
+    "name": "50cm Multi Color Sparklers",
+    "category": "Sparklers",
+    "originalPrice": 480,
+    "discountPrice": 185,
+    "description": "Giant sparklers, colors change in sequence, 5 sticks"
+  },
+  {
+    "id": "fp_1",
+    "name": "Flower Pots Small",
+    "category": "Flower Pots",
+    "originalPrice": 100,
+    "discountPrice": 35,
+    "description": "Compact fountains, gold sparks, 10 pieces"
+  },
+  {
+    "id": "fp_2",
+    "name": "Flower Pots Big",
+    "category": "Flower Pots",
+    "originalPrice": 160,
+    "discountPrice": 55,
+    "description": "Medium height golden shower, 10 pieces"
+  },
+  {
+    "id": "fp_3",
+    "name": "Flower Pots Special",
+    "category": "Flower Pots",
+    "originalPrice": 220,
+    "discountPrice": 78,
+    "description": "Silver and gold glitter fountain, 10 pieces"
+  },
+  {
+    "id": "fp_4",
+    "name": "Flower Pots Ashok",
+    "category": "Flower Pots",
+    "originalPrice": 320,
+    "discountPrice": 110,
+    "description": "Extra height sparkling golden tree, 10 pieces"
+  },
+  {
+    "id": "fp_5",
+    "name": "Flower Pots Deluxe",
+    "category": "Flower Pots",
+    "originalPrice": 450,
+    "discountPrice": 165,
+    "description": "High-altitude crackling multi-color pots, 10 pieces"
+  },
+  {
+    "id": "fp_6",
+    "name": "Color Flower Pots",
+    "category": "Flower Pots",
+    "originalPrice": 360,
+    "discountPrice": 130,
+    "description": "Splendid red and green changing fountain, 10 pieces"
+  },
+  {
+    "id": "ch_1",
+    "name": "Ground Chakkars Zamin",
+    "category": "Chakkars / Ground Wheels",
+    "originalPrice": 90,
+    "discountPrice": 32,
+    "description": "Fast spinning wheels, golden sparks, 10 pieces"
+  },
+  {
+    "id": "ch_2",
+    "name": "Ground Chakkars Special",
+    "category": "Chakkars / Ground Wheels",
+    "originalPrice": 130,
+    "discountPrice": 45,
+    "description": "Wider radius spinning wheel, 10 pieces"
+  },
+  {
+    "id": "ch_3",
+    "name": "Ground Chakkars Deluxe",
+    "category": "Chakkars / Ground Wheels",
+    "originalPrice": 190,
+    "discountPrice": 68,
+    "description": "High speed silver sparks, 10 pieces"
+  },
+  {
+    "id": "ch_4",
+    "name": "Ground Chakkars Big",
+    "category": "Chakkars / Ground Wheels",
+    "originalPrice": 250,
+    "discountPrice": 88,
+    "description": "Heavy weight, spins up to 30 seconds, 10 pieces"
+  },
+  {
+    "id": "ch_5",
+    "name": "Ground Chakkars Red & Green",
+    "category": "Chakkars / Ground Wheels",
+    "originalPrice": 320,
+    "discountPrice": 115,
+    "description": "Dual color ring effect wheel, 10 pieces"
+  },
+  {
+    "id": "ro_1",
+    "name": "Baby Rocket",
+    "category": "Rockets",
+    "originalPrice": 80,
+    "discountPrice": 28,
+    "description": "Cute micro rockets, high speed lift off, 10 pieces"
+  },
+  {
+    "id": "ro_2",
+    "name": "Lunik Rocket",
+    "category": "Rockets",
+    "originalPrice": 130,
+    "discountPrice": 45,
+    "description": "Mid-sized rocket with crackling tails, 10 pieces"
+  },
+  {
+    "id": "ro_3",
+    "name": "Sound Rocket",
+    "category": "Rockets",
+    "originalPrice": 190,
+    "discountPrice": 68,
+    "description": "High altitude flight with loud report, 10 pieces"
+  },
+  {
+    "id": "ro_4",
+    "name": "Whistling Rocket",
+    "category": "Rockets",
+    "originalPrice": 320,
+    "discountPrice": 110,
+    "description": "Loud screeching sound during ascent, 10 pieces"
+  },
+  {
+    "id": "ro_5",
+    "name": "Deluxe Rocket",
+    "category": "Rockets",
+    "originalPrice": 420,
+    "discountPrice": 150,
+    "description": "Heavy payload, spectacular crackling shell burst, 10 pieces"
+  },
+  {
+    "id": "la_1",
+    "name": "28 Chorsa Lari",
+    "category": "Garlands / Laris",
+    "originalPrice": 60,
+    "discountPrice": 20,
+    "description": "Mini garland, rapid fire, 1 unit"
+  },
+  {
+    "id": "la_2",
+    "name": "50 Lari",
+    "category": "Garlands / Laris",
+    "originalPrice": 100,
+    "discountPrice": 35,
+    "description": "Standard fast crackling lari, 1 unit"
+  },
+  {
+    "id": "la_3",
+    "name": "100 Lari",
+    "category": "Garlands / Laris",
+    "originalPrice": 200,
+    "discountPrice": 70,
+    "description": "Classic Diwali sound garland, 1 unit"
+  },
+  {
+    "id": "la_4",
+    "name": "1000 Wala Garland",
+    "category": "Garlands / Laris",
+    "originalPrice": 1100,
+    "discountPrice": 380,
+    "description": "Continuous crackling for 1.5 minutes, 1 unit"
+  },
+  {
+    "id": "la_5",
+    "name": "5000 Wala Garland",
+    "category": "Garlands / Laris",
+    "originalPrice": 5200,
+    "discountPrice": 1850,
+    "description": "Giant wholesale garland, runs 5 mins, 1 unit"
+  },
+  {
+    "id": "la_6",
+    "name": "10000 Wala Garland",
+    "category": "Garlands / Laris",
+    "originalPrice": 10000,
+    "discountPrice": 3600,
+    "description": "Mega grand finale garland, non-stop thunder, 1 unit"
+  },
+  {
+    "id": "ff_1",
+    "name": "1.5 Inch Fancy Shells",
+    "category": "Fancy Fountains & Shells",
+    "originalPrice": 380,
+    "discountPrice": 140,
+    "description": "Single shot aerial color bouquet, 1 piece"
+  },
+  {
+    "id": "ff_2",
+    "name": "2 Inch Fancy Shells",
+    "category": "Fancy Fountains & Shells",
+    "originalPrice": 550,
+    "discountPrice": 195,
+    "description": "High altitude broad willow shell, 1 piece"
+  },
+  {
+    "id": "ff_3",
+    "name": "12 Shot Rider",
+    "category": "Fancy Fountains & Shells",
+    "originalPrice": 650,
+    "discountPrice": 230,
+    "description": "Multi-shot cake, repeating star bursts, 1 unit"
+  },
+  {
+    "id": "ff_4",
+    "name": "25 Shot Multi Color",
+    "category": "Fancy Fountains & Shells",
+    "originalPrice": 1300,
+    "discountPrice": 460,
+    "description": "25 rapid shots of red, green, silver dahlias, 1 unit"
+  },
+  {
+    "id": "ff_5",
+    "name": "50 Shot Premium",
+    "category": "Fancy Fountains & Shells",
+    "originalPrice": 2600,
+    "discountPrice": 920,
+    "description": "Premium multi-effect display cake, 1 unit"
+  },
+  {
+    "id": "ff_6",
+    "name": "120 Shot Grand Finale",
+    "category": "Fancy Fountains & Shells",
+    "originalPrice": 6500,
+    "discountPrice": 2250,
+    "description": "Professional aerial show, 2 minutes non-stop, 1 unit"
+  }
+]

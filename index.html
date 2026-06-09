@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spark & Boom Wholesalers - Quick Order Form</title>
+  <meta name="description" content="Wholesale firecrackers quick order sheet. Order premium Sivakasi crackers directly via WhatsApp.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="main-header">
+    <div class="header-top container">
+      <div class="brand">
+        <span class="brand-icon">💥</span>
+        <div class="brand-text">
+          <h1 id="header-store-name">Spark & Boom Wholesalers</h1>
+          <span class="subtext">Sivakasi Direct Wholesale Price list</span>
+        </div>
+      </div>
+      <div class="header-controls">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+          <!-- Moon Icon (Default Dark) -->
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <!-- Sun Icon (Hidden by default) -->
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+        <button id="settings-toggle" class="icon-btn" aria-label="Owner Settings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search & Navigation Block -->
+    <div class="header-bottom container">
+      <div class="search-wrapper">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="search-input" placeholder="Search firecrackers (e.g., Sparklers)..." aria-label="Search items">
+        <button id="clear-search" class="clear-btn" style="display: none;">&times;</button>
+      </div>
+      
+      <!-- Horizontal Categories Bar -->
+      <div class="categories-nav" id="categories-nav">
+        <!-- Navigation chips will be generated here -->
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="container content-area">
+    <!-- Notice Banner -->
+    <div class="notice-banner">
+      <div class="notice-content">
+        <span class="notice-badge">Wholesale Only</span>
+        <span class="notice-text">Get up to <strong class="highlight-discount">70% OFF</strong> retail MRP. Minimum order value: <strong id="notice-min-order">₹3,000</strong>.</span>
+      </div>
+    </div>
+
+    <!-- Continuous Form Table Container -->
+    <div id="quick-order-form" class="quick-order-form">
+      <div id="product-tables-container">
+        <!-- Dynamic Category Tables rendered by JS -->
+        <div class="skeleton-loader">
+          <div class="skeleton-title"></div>
+          <div class="skeleton-row"></div>
+          <div class="skeleton-row"></div>
+          <div class="skeleton-row"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Sticky Footer Cart -->
+  <div id="sticky-cart" class="sticky-cart">
+    <div class="container cart-inner">
+      <div class="cart-stats">
+        <div class="stat-group">
+          <div class="stat-val" id="cart-total-qty">0</div>
+          <div class="stat-lbl">Items</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-group savings">
+          <div class="stat-val" id="cart-total-savings">₹0</div>
+          <div class="stat-lbl">Savings</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-group amount">
+          <div class="stat-val" id="cart-total-amount">₹0</div>
+          <div class="stat-lbl">Grand Total</div>
+        </div>
+      </div>
+
+      <div class="cart-actions">
+        <!-- Minimum order progress indicator -->
+        <div id="min-order-progress-container" class="min-order-progress-container">
+          <span class="min-order-progress-text" id="min-order-progress-text">Add ₹3,000 to unlock WhatsApp checkout</span>
+          <div class="progress-bar-bg">
+            <div id="min-order-progress-bar" class="progress-bar-fill" style="width: 0%"></div>
+          </div>
+        </div>
+        <button id="whatsapp-checkout-btn" class="checkout-btn" disabled>
+          <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.335 4.975L2 22l5.133-1.347A9.919 9.919 0 0 0 12.01 22c5.507 0 9.991-4.479 9.992-9.985a9.989 9.989 0 0 0-9.99-10.015zm5.792 14.172c-.253.712-1.47 1.285-2.016 1.366-.49.073-1.127.132-3.262-.751-2.73-1.13-4.484-3.905-4.621-4.087-.136-.18-1.093-1.453-1.093-2.771 0-1.318.682-1.968.955-2.24.273-.272.592-.34.79-.34.197 0 .396.002.568.01.18.008.423-.069.664.512.246.592.839 2.052.912 2.197.073.146.12.316.023.511-.097.195-.146.316-.29.488-.146.17-.306.381-.439.512-.148.146-.303.306-.13.601.173.295.768 1.267 1.65 2.053.882.787 1.625 1.028 1.954 1.163.33.136.52.115.714-.103.195-.218.839-.976 1.063-1.31.223-.333.447-.278.751-.164.304.115 1.933.911 2.262 1.076.33.164.55.244.63.38.08.136.08.79-.172 1.503z"/></svg>
+          Order on WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Customer Details Modal -->
+  <div id="checkout-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2>Complete Your Order</h2>
+        <button id="close-checkout-modal" class="close-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="checkout-form" class="checkout-form">
+          <div class="form-section-title">Delivery Information</div>
+          <div class="form-group">
+            <label for="cust-name">Full Name *</label>
+            <input type="text" id="cust-name" placeholder="Enter your full name" required>
+          </div>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="cust-phone">WhatsApp Number *</label>
+              <input type="tel" id="cust-phone" placeholder="Enter your mobile number" required>
+            </div>
+            <div class="form-group">
+              <label for="cust-city">City / Town *</label>
+              <input type="text" id="cust-city" placeholder="E.g., Chennai, Madurai" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cust-address">Complete Delivery Address *</label>
+            <textarea id="cust-address" rows="3" placeholder="Enter full address with landmark and pincode" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="cust-notes">Special Instructions (Optional)</label>
+            <input type="text" id="cust-notes" placeholder="E.g., Deliver before Friday, Call before arrival">
+          </div>
+
+          <div class="form-section-title">Order Summary</div>
+          <div class="order-summary-box">
+            <div class="summary-list" id="summary-items-list">
+              <!-- Dynamically populated selected items -->
+            </div>
+            <div class="summary-footer">
+              <div class="summary-row">
+                <span>Total Items Ordered:</span>
+                <span id="summary-total-qty">0</span>
+              </div>
+              <div class="summary-row savings-text">
+                <span>Total Savings:</span>
+                <span id="summary-total-savings">₹0</span>
+              </div>
+              <div class="summary-row grand-total-row">
+                <span>Total Amount Payable:</span>
+                <span id="summary-total-amount">₹0</span>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" id="submit-order-btn" class="submit-order-btn">
+            <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.335 4.975L2 22l5.133-1.347A9.919 9.919 0 0 0 12.01 22c5.507 0 9.991-4.479 9.992-9.985a9.989 9.989 0 0 0-9.99-10.015zm5.792 14.172c-.253.712-1.47 1.285-2.016 1.366-.49.073-1.127.132-3.262-.751-2.73-1.13-4.484-3.905-4.621-4.087-.136-.18-1.093-1.453-1.093-2.771 0-1.318.682-1.968.955-2.24.273-.272.592-.34.79-.34.197 0 .396.002.568.01.18.008.423-.069.664.512.246.592.839 2.052.912 2.197.073.146.12.316.023.511-.097.195-.146.316-.29.488-.146.17-.306.381-.439.512-.148.146-.303.306-.13.601.173.295.768 1.267 1.65 2.053.882.787 1.625 1.028 1.954 1.163.33.136.52.115.714-.103.195-.218.839-.976 1.063-1.31.223-.333.447-.278.751-.164.304.115 1.933.911 2.262 1.076.33.164.55.244.63.38.08.136.08.79-.172 1.503z"/></svg>
+            Send Order on WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Store Settings Modal (For owner customization) -->
+  <div id="settings-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2>Store & Checkout Settings</h2>
+        <button id="close-settings-modal" class="close-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="settings-form" class="settings-form">
+          <div class="form-group">
+            <label for="set-store-name">Wholesale Business Name</label>
+            <input type="text" id="set-store-name" placeholder="Spark & Boom Wholesalers" value="Spark & Boom Wholesalers">
+          </div>
+          <div class="form-group">
+            <label for="set-whatsapp-phone">Wholesale WhatsApp Number *</label>
+            <input type="text" id="set-whatsapp-phone" placeholder="E.g., +919876543210 (Include country code)" value="+919876543210" required>
+            <small class="help-text">Include country code without '+' or spaces. E.g., 919876543210 for India.</small>
+          </div>
+          <div class="form-group">
+            <label for="set-min-order">Minimum Order Amount (₹) *</label>
+            <input type="number" id="set-min-order" placeholder="3000" value="3000" min="0" required>
+            <small class="help-text">Checkout is locked until the cart totals this value. Set to 0 to disable minimum order.</small>
+          </div>
+          <button type="submit" class="save-settings-btn">Save Configuration</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>

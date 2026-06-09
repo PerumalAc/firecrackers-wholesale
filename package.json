@@ -1,0 +1,12 @@
+{
+  "name": "firecrackers-wholesale-order-form",
+  "version": "1.0.0",
+  "description": "Quick order sheet web application for a firecrackers wholesale business with WhatsApp checkout.",
+  "scripts": {
+    "dev": "npx http-server -p 3000 -c-1"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
